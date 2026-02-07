@@ -1,6 +1,10 @@
 pipeline{
     agent any
 
+    tools {
+        dotnetsdk 'dotnet8'
+    }
+
     stages{
         stage("Restore dependencies"){
             steps{
